@@ -1,11 +1,12 @@
 <script setup>
 
+import { defineProps } from 'vue';
+
 const props = defineProps({
-  name: String,
-  studID: Number,
-  course: String,
-  year: Number,
-  Email: String
+    membershipData: {
+        type: Object,
+        required: true
+    }
 })
 
 

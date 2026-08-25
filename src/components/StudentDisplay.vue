@@ -10,13 +10,13 @@ import App from '..App.vue'
 
 import { defineProps } from 'vue';
 import StudentForm from './StudentForm.vue';
+import App from '../App.vue'
 
 const props = defineProps({
-    name: String,
-    studID: Number,
-    course: String,
-    year: String,
-    email: String
+    membershipData: {
+        type: Object,
+        required: true
+    }
 })
 
 
