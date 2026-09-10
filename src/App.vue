@@ -1,29 +1,26 @@
 <script setup>
-
-import { defineProps } from 'vue';
-
-const props = defineProps({
-    membershipData: {
-        type: Object,
-        required: true
-    }
-})
-
-
-import StudentForm from './components/StudentForm.vue';
-
-
-function handleMembershipSubmit(membershipData) {
-  console.log("Membership Data:", membershipData);
-}
-
+import { RouterLink } from 'vue-router';
 
 </script>
 
-
-
 <template>
+  <div>
+    <nav>
+      <RouterLink to="/">Home</RouterLink>
+      |
+      <RouterLink to="/product">Product</RouterLink>
+      |
+      <RouterLink to="/order">Order</RouterLink>
+      |
+      <RouterLink to="/basket">Basket</RouterLink>
+      |
+      <RouterLink to="/options">Options</RouterLink>
+      <!-- |
+      <RouterLink to="/composable">Composable</RouterLink> -->
+    </nav>
 
-  <StudentForm @student-submitted="handleMembershipSubmit"/>
+
+    <br>
+    <RouterView />
+  </div>
 </template>
-
